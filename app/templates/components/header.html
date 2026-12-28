@@ -1,0 +1,76 @@
+<header class="tmp-header-area-start header-one header--sticky header--transparent">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="header-content">
+                    <div class="logo">
+                        <a href="#home">
+                            <span class="logo-text">{{ personal_info.name }}</span>
+                        </a>
+                    </div>
+                    <div class="tmp-mainmenu-nav d-none d-xl-block">
+                        <nav class="navbar-example2 onepagenav">
+                            <ul class="tmp-mainmenu nav nav-pills">
+                                <li class="nav-item"><a class="smoth-animation" href="#home">Home</a></li>
+                                <li class="nav-item"><a class="smoth-animation" href="#about">About</a></li>
+                                <li class="nav-item"><a class="smoth-animation" href="#skills">Skills</a></li>
+                                <li class="nav-item"><a class="smoth-animation" href="#contact">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+
+                    <div class="tmp-header-right">
+                        <div class="social-share-wrapper d-none d-md-block">
+                            <div class="social-link">
+                                <a href="{{ personal_info.linkedin_url }}" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="{{ personal_info.bluesky_url }}" target="_blank"><i class="fa-solid fa-cloud"></i></a>
+                                <a href="{{ personal_info.youtube_url }}" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="{{ personal_info.github_url }}" target="_blank"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="tmp-side-collups-area d-block d-xl-none">
+                            <button class="hamberger-menu humberger_menu_active">
+                                <i class="fa-solid fa-bars"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="d-block d-xl-none">
+    <div class="tmp-popup-mobile-menu">
+        <div class="inner">
+            <div class="header-top">
+                <div class="logo">
+                    <a href="#home" class="logo-text">{{ personal_info.name }}</a>
+                </div>
+                <div class="close-menu">
+                    <button class="close-button tmp-round-action-btn">
+                        <i class="fa-sharp fa-light fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <ul class="tmp-mainmenu onepagenav">
+                <li class="nav-item"><a class="smoth-animation" href="#home">Home</a></li>
+                <li class="nav-item"><a class="smoth-animation" href="#about">About</a></li>
+                <li class="nav-item"><a class="smoth-animation" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="smoth-animation" href="#contact">Contact</a></li>
+                    </ul>
+
+            <div class="social-wrapper mt--40">
+                <span class="subtitle">Connect with me</span>
+                    <div class="social-link">
+                        <a href="{{ personal_info.linkedin_url }}" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="{{ personal_info.bluesky_url }}" target="_blank"><i class="fa-solid fa-cloud"></i></a>
+                        <a href="{{ personal_info.youtube_url }}" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="{{ personal_info.github_url }}" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    </div>
+            </div>
+        </div>
+    </div>
+</div> 

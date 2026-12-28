@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="{{ personal_info.name }} - {{ personal_info.title }}">
+    <link rel="shortcut icon" type="image/x-icon" href="{{ url_for('static', filename=personal_info.favicon) }}">
+    <title>{% block title %}{{ personal_info.name }} - Portfolio{% endblock %}</title>
+    
+    {% include 'components/stylesheets.html' %}
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body class="spybody" data-spy="scroll" data-bs-target=".navbar-example2" data-offset="150">
+    {% include 'components/header.html' %}
+    
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    
+    {% include 'components/footer.html' %}
+    {% include 'components/scroll_to_top.html' %}
+    {% include 'components/scripts.html' %}
+    {% block extra_js %}{% endblock %}
+</body>
+</html> 

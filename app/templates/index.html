@@ -1,0 +1,340 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <div class="tmp-banner-one-area style-4" id="home">
+        <div class="container">
+            <div class="banner-one-main-wrapper">
+                <div class="row align-items-center">
+                    <div class="col-lg-12">
+                        <div class="inner text-center">
+                            <div class="thumbnail-author">
+                                <div class="loader-bg-pattern-wrapper">
+                                    <div class="loader-bg-pattern">
+                                        <div class="box">
+                                            <div class="logo">
+                                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 94 94" class="svg">
+                                                    <path d="M38.0481 4.82927C38.0481 2.16214 40.018 0 42.4481 0H51.2391C53.6692 0 55.6391 2.16214 55.6391 4.82927V40.1401C55.6391 48.8912 53.2343 55.6657 48.4248 60.4636C43.6153 65.2277 36.7304 67.6098 27.7701 67.6098C18.8099 67.6098 11.925 65.2953 7.11548 60.6663C2.37183 56.0036 3.8147e-06 49.2967 3.8147e-06 40.5456V4.82927C3.8147e-06 2.16213 1.96995 0 4.4 0H13.2405C15.6705 0 17.6405 2.16214 17.6405 4.82927V39.1265C17.6405 43.7892 18.4805 47.2018 20.1605 49.3642C21.8735 51.5267 24.4759 52.6079 27.9678 52.6079C31.4596 52.6079 34.0127 51.5436 35.6268 49.4149C37.241 47.2863 38.0481 43.8399 38.0481 39.0758V4.82927Z"></path>
+                                                    <path d="M86.9 61.8682C86.9 64.5353 84.9301 66.6975 82.5 66.6975H73.6595C71.2295 66.6975 69.2595 64.5353 69.2595 61.8682V4.82927C69.2595 2.16214 71.2295 0 73.6595 0H82.5C84.9301 0 86.9 2.16214 86.9 4.82927V61.8682Z"></path>
+                                                    <path d="M2.86102e-06 83.2195C2.86102e-06 80.5524 1.96995 78.3902 4.4 78.3902H83.6C86.0301 78.3902 88 80.5524 88 83.2195V89.1707C88 91.8379 86.0301 94 83.6 94H4.4C1.96995 94 0 91.8379 0 89.1707L2.86102e-06 83.2195Z"></path>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="box"></div>
+                                        <div class="box"></div>
+                                        <div class="box"></div>
+                                        <div class="box"></div>
+                                    </div>
+                                </div>
+                                <img src="{{ url_for('static', filename=personal_info.profile_image) }}" alt="{{ personal_info.name }}">
+                            </div>
+                            <h1 class="title tmp-scroll-trigger tmp-fade-in animation-order-2">I'm {{ personal_info.name }}<br>
+                                <span class="header-caption">
+                                    <span class="cd-headline clip is-full-width">
+                                        <span class="cd-words-wrapper">
+                                            <b class="is-visible theme-gradient">Director, Emerging Technologies</b>
+                                            <b class="is-hidden theme-gradient">Regional Director, AI Collective</b>
+                                            <b class="is-hidden theme-gradient">Solutions Architect</b>
+                                            <b class="is-hidden theme-gradient">Java Champion</b>
+                                            <b class="is-hidden theme-gradient">Community Leader</b>
+                                            <b class="is-hidden theme-gradient">Tech Speaker</b>
+                                        </span>
+                                    </span>
+                                </span>
+                            </h1>
+
+                            <div class="button-area-banner-one tmp-scroll-trigger tmp-fade-in animation-order-4 mt--30 mt_sm--20">
+                                <a class="tmp-btn hover-icon-reverse radius-round" href="{{ url_for('static', filename=personal_info.cv_file) }}" download>
+                                    <span class="icon-reverse-wrapper">
+                                        <span class="btn-text">Download My CV</span>
+                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="galaxy"></div>
+        <div id="particles-js"></div>
+    </div>
+
+    <section id="about" class="service-area tmp-section-gap">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-1 tmp-link-animation">
+                        <div class="service-card-icon">
+                            <i class="fa-light fa-pen-ruler"></i>
+                        </div>
+                        <h4 class="service-title"><a href="#">Java Development</a></h4>
+                        <p class="service-para">15+ Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                        <div class="service-card-icon">
+                            <i class="fa-light fa-bezier-curve"></i>
+                        </div>
+                        <h4 class="service-title"><a href="#">Cloud Architecture</a></h4>
+                        <p class="service-para">10+ Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-3 tmp-link-animation">
+                        <div class="service-card-icon">
+                            <i class="fa-light fa-lightbulb"></i>
+                        </div>
+                        <h4 class="service-title"><a href="#">Tech Leadership</a></h4>
+                        <p class="service-para">12+ Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="service-card-v1 tmp-scroll-trigger tmp-fade-in animation-order-4 tmp-link-animation">
+                        <div class="service-card-icon">
+                            <i class="fa-light fa-envelope"></i>
+                        </div>
+                        <h4 class="service-title"><a href="#">Public Speaking</a></h4>
+                        <p class="service-para">8+ Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="skills" class="tmp-skill-area tmp-section-gapBottom">
+        <div class="container">
+            <div class="row">
+                <div class="inner">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="progress-wrapper">
+                                <div class="content">
+                                    <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                        Technical Skills <span><img src="{{ url_for('static', filename='images/custom-line/custom-line.png') }}" alt="custom-line"></span>
+                                    </h2>
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">JAVA</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay=".3s" role="progressbar" style="width: 95%; visibility: visible; animation-duration: 0.5s; animation-delay: 0.3s; animation-name: fadeInLeft;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">95%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">SPRING FRAMEWORK</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">90%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">CLOUD PLATFORMS</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.7s" data-wow-delay=".5s" role="progressbar" style="width: 85%; visibility: visible; animation-duration: 0.7s; animation-delay: 0.5s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">85%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">MICROSERVICES</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">90%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="progress-wrapper">
+                                <div class="content">
+                                    <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                        Leadership Skills <span><img src="{{ url_for('static', filename='images/custom-line/custom-line.png') }}" alt="custom-line"></span>
+                                    </h2>
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">PUBLIC SPEAKING</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.5s" data-wow-delay=".3s" role="progressbar" style="width: 95%; visibility: visible; animation-duration: 0.5s; animation-delay: 0.3s; animation-name: fadeInLeft;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">95%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">TEAM LEADERSHIP</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.6s" data-wow-delay=".4s" role="progressbar" style="width: 90%; visibility: visible; animation-duration: 0.6s; animation-delay: 0.4s; animation-name: fadeInLeft;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">90%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">COMMUNITY BUILDING</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.7s" data-wow-delay=".5s" role="progressbar" style="width: 85%; visibility: visible; animation-duration: 0.7s; animation-delay: 0.5s; animation-name: fadeInLeft;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">85%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="progress-charts">
+                                        <h6 class="heading heading-h6">STRATEGIC PLANNING</h6>
+                                        <div class="progress">
+                                            <div class="progress-bar wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay=".6s" role="progressbar" style="width: 80%; visibility: visible; animation-duration: 0.8s; animation-delay: 0.6s; animation-name: fadeInLeft;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                                <span class="percent-label">80%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     
+    <section class="get-in-touch-area tmp-section-gapTop" id="contact">
+        <div class="container">
+            <div class="get-in-touch-wrapper tmponhover">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="contact-inner">
+                            <div class="section-head section-head-one-side text-align-left tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                <span class="title">Let's Connect</span>
+                            </div>
+                            <ul class="ft-link v2">
+                                <!-- Email section commented out - not ready yet
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-1 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">E-mail:</h4>
+                                        <a href="mailto:mary@mary-g.com">mary@mary-g.com</a>
+                                    </div>
+                                </li>
+                                -->
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                    <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">Location:</h4>
+                                        <div>{{ personal_info.location }}</div>
+                                    </div>
+                                </li>
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">LinkedIn:</h4>
+                                        <a href="{{ personal_info.linkedin_url }}" target="_blank">mary-grygleski</a>
+                                    </div>
+                                </li>
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-3 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-brands fa-youtube"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">YouTube:</h4>
+                                        <a href="{{ personal_info.youtube_url }}" target="_blank">@marygrygleski9271</a>
+                                    </div>
+                                </li>
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-4 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-brands fa-github"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">GitHub:</h4>
+                                        <a href="{{ personal_info.github_url }}" target="_blank">mgrygles</a>
+                                    </div>
+                                </li>
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-5 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-regular fa-calendar"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">Schedule Meeting:</h4>
+                                        <a href="{{ personal_info.calendly_url }}" target="_blank">calendly.com/mgrygles</a>
+                                    </div>
+                                </li>
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-6 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-brands fa-discord"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">Discord:</h4>
+                                        <a href="{{ personal_info.discord_url }}" target="_blank">Join Community</a>
+                                    </div>
+                                </li>
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-7 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-solid fa-cloud"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">Bluesky:</h4>
+                                        <a href="{{ personal_info.bluesky_url }}" target="_blank">@mgrygles.bsky.social</a>
+                                    </div>
+                                </li>
+                                <!-- Blog section commented out - not ready yet
+                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-9 tmp-link-animation">
+                                    <span class="ft-icon"><i class="fa-solid fa-globe"></i></span>
+                                    <div class="ft-link-wrap">
+                                        <h4 class="link-title">Blog:</h4>
+                                        <a href="https://techblog.mary-g.com" target="_blank">techblog.mary-g.com</a>
+                                    </div>
+                                </li>
+                                -->
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="contact-inner">
+                            <div class="section-head section-head-one-side text-align-left tmp-scroll-trigger tmp-fade-in animation-order-1">
+                                <span class="title">Contact Me</span>
+                            </div>
+                            <div class="contact-form">
+                                <div id="form-messages" class="form-messages"></div>
+                                <form class="tmp-dynamic-form" id="contact-form" method="POST" action="/contact">
+                                    <div class="contact-form-wrapper row g-4">
+                                        <div class="col-lg-6">
+                                            <div class="form-group">
+                                                <input class="input-field" name="name" id="contact-name" placeholder="Your Name" type="text" required>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-6">
+                                            <div class="form-group">
+                                                <input class="input-field" id="contact-email" name="email" placeholder="Your Email" type="email" required>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-12">
+                                            <div class="form-group">
+                                                <input class="input-field" type="text" id="subject" name="subject" placeholder="Subject">
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-12">
+                                            <div class="form-group">
+                                                <textarea class="input-field" placeholder="Your Message" name="message" id="contact-message" required></textarea>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-lg-12">
+                                            <div class="tmp-button-here">
+                                                <button class="tmp-btn hover-icon-reverse radius-round w-100" name="submit" type="submit" id="submit">
+                                                    <span class="icon-reverse-wrapper">
+                                                        <span class="btn-text">Send Message</span>
+                                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                                    </span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock %} 
