@@ -53,7 +53,7 @@ class AppConfig:
 @dataclass
 class PersonalInfo:
     name: str = "Mary Grygleski"
-    title: str = "AI & Technology Strategist, Evangelism & Solutions Architect, Codex Ambassador, Java Champion""
+    title: str = "AI & Technology Strategist, Evangelism & Solutions Architect, Codex Ambassador, Java Champion"
     linkedin_url: str = "https://linkedin.com/in/mary-grygleski"
     youtube_url: str = "https://youtube.com/@marygrygleski9271"
     github_url: str = "https://github.com/mgrygles"
