@@ -213,15 +213,7 @@
                                 <span class="title">Let's Connect</span>
                             </div>
                             <ul class="ft-link v2">
-                                <!-- Email section commented out - not ready yet
-                                <li class="tmp-scroll-trigger tmp-fade-in animation-order-1 tmp-link-animation">
-                                    <span class="ft-icon"><i class="fa-solid fa-envelope"></i></span>
-                                    <div class="ft-link-wrap">
-                                        <h4 class="link-title">E-mail:</h4>
-                                        <a href="mailto:mary@mary-g.com">mary@mary-g.com</a>
-                                    </div>
-                                </li>
-                                -->
+                                {% if personal_info.location is defined and personal_info.location %}
                                 <li class="tmp-scroll-trigger tmp-fade-in animation-order-1">
                                     <span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>
                                     <div class="ft-link-wrap">
@@ -229,6 +221,7 @@
                                         <div>{{ personal_info.location }}</div>
                                     </div>
                                 </li>
+                                {% endif %}
                                 <li class="tmp-scroll-trigger tmp-fade-in animation-order-2 tmp-link-animation">
                                     <span class="ft-icon"><i class="fa-brands fa-linkedin-in"></i></span>
                                     <div class="ft-link-wrap">
@@ -288,6 +281,29 @@
                             <div class="section-head section-head-one-side text-align-left tmp-scroll-trigger tmp-fade-in animation-order-1">
                                 <span class="title">Contact Me</span>
                             </div>
+                            {% if static_site|default(false) %}
+                            <div class="contact-form">
+                                <p>I'd love to hear from you about speaking, technology, and collaboration.</p>
+                                <div class="tmp-button-here mt--30">
+                                    <a class="tmp-btn hover-icon-reverse radius-round w-100" href="{{ personal_info.linkedin_url }}" target="_blank" rel="noopener noreferrer">
+                                        <span class="icon-reverse-wrapper">
+                                            <span class="btn-text">Connect on LinkedIn</span>
+                                            <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                            <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                        </span>
+                                    </a>
+                                </div>
+                                <div class="tmp-button-here mt--20">
+                                    <a class="tmp-btn hover-icon-reverse radius-round w-100" href="{{ personal_info.calendly_url }}" target="_blank" rel="noopener noreferrer">
+                                        <span class="icon-reverse-wrapper">
+                                            <span class="btn-text">Schedule a Meeting</span>
+                                            <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                            <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                            {% else %}
                             <div class="contact-form">
                                 <div id="form-messages" class="form-messages"></div>
                                 <form class="tmp-dynamic-form" id="contact-form" method="POST" action="/contact">
@@ -330,6 +346,7 @@
                                     </div>
                                 </form>
                             </div>
+                            {% endif %}
                         </div>
                     </div>
                 </div>

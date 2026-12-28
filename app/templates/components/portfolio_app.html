@@ -25,6 +25,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
+    {% if not static_site|default(false) %}
     const contactForm = document.getElementById('contact-form');
     const formMessages = document.getElementById('form-messages');
 
@@ -64,6 +65,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
     
+    {% endif %}
+
     if (typeof WOW !== 'undefined') {
         new WOW().init();
     }

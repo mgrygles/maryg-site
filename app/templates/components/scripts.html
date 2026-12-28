@@ -14,7 +14,9 @@
 <script src="{{ url_for('static', filename='js/vendor/waw.js') }}"></script>
 <script src="{{ url_for('static', filename='js/plugins/isotop.js') }}"></script>
 <script src="{{ url_for('static', filename='js/plugins/animation.js') }}"></script>
+{% if not static_site|default(false) %}
 <script src="{{ url_for('static', filename='js/plugins/contact.form.js') }}"></script>
+{% endif %}
 <script src="{{ url_for('static', filename='js/vendor/backtop.js') }}"></script>
 <script src="{{ url_for('static', filename='js/vendor/particle.js') }}"></script>
 <script src="{{ url_for('static', filename='js/plugins/text-type.js') }}"></script>
