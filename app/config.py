@@ -57,7 +57,7 @@ class PersonalInfo:
     linkedin_url: str = "https://linkedin.com/in/mary-grygleski"
     youtube_url: str = "https://youtube.com/@marygrygleski9271"
     github_url: str = "https://github.com/mgrygles"
-    calendly_url: str = "https://calendly.com/mgrygles"
+    calendly_url: str = "https://calendly.com/mary-grygleski"
     discord_url: str = "https://discord.gg/RMU4Juw"
     bluesky_url: str = "https://bsky.app/profile/mgrygles.bsky.social"
     profile_image: str = "images/mary-profile.jpg"
